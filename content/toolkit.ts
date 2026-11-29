@@ -1,0 +1,92 @@
+import type { ToolkitTip } from "./types";
+
+/** General, non-clinical tips. Unlocked by quest completion — never scored. */
+export const toolkitTips: ToolkitTip[] = [
+  {
+    id: "tip-check-in",
+    title: "A check-in that doesn't interrogate",
+    body: "Try: 'I noticed you've been quiet in chat — want to talk, or would you rather I just hang out?' Give them a way to say no without feeling odd.",
+    category: "check-in",
+    unlockedBy: ["chat-corner-2"],
+    minutes: 1,
+  },
+  {
+    id: "tip-two-minute-reset",
+    title: "The two-minute reset",
+    body: "Stand up, look out a window, name three colours you can see, then take one slow breath. That's it. It's a pause, not a fix.",
+    category: "reset",
+    unlockedBy: ["mind-gym-1"],
+    minutes: 2,
+  },
+  {
+    id: "tip-name-it",
+    title: "Name it to tame it (loosely)",
+    body: "Finding a more exact word — 'frustrated' instead of 'bad' — can make a feeling easier to talk about. There's no perfect word; borrow one if you need it.",
+    category: "check-in",
+    unlockedBy: ["reflection-tower-1"],
+  },
+  {
+    id: "tip-break-it-down",
+    title: "Make a task smaller than you think it needs to be",
+    body: "Open the document. Write the title. Set a five-minute timer. Starting is a skill, and you can start again even if you stop.",
+    category: "routines",
+    unlockedBy: ["campus-hill-1"],
+    minutes: 5,
+  },
+  {
+    id: "tip-extension",
+    title: "Asking for an extension",
+    body: "Try: 'I'm finding the deadline tight because of X. Could I have until Friday, and would a shorter version be okay?' Ask early, be specific, and accept a no without arguing.",
+    category: "help",
+    unlockedBy: ["campus-hill-2"],
+  },
+  {
+    id: "tip-screen-down",
+    title: "A screen-down that's actually doable",
+    body: "Put the phone across the room ten minutes earlier than usual, even twice a week. Charge it outside the bedroom if that works for your setup.",
+    category: "routines",
+    unlockedBy: ["night-harbor-2"],
+  },
+  {
+    id: "tip-boundary",
+    title: "A boundary with a gate",
+    body: "Short, kind, specific: 'I can't tonight, but I can Saturday.' You don't owe a long explanation. The gate is what you're willing to offer.",
+    category: "boundaries",
+    unlockedBy: ["family-lane-2"],
+  },
+  {
+    id: "tip-trusted-adult",
+    title: "How to contact a counsellor",
+    body: "Ask a teacher, tutor or school office: 'Who can I talk to, and how do I book it?' If you're nervous, write it down or show someone this page. You can ask someone to go with you.",
+    category: "help",
+    unlockedBy: ["helpers-hall-2", "reflection-tower-3"],
+  },
+  {
+    id: "tip-pass-it-on",
+    title: "When to bring in someone else",
+    body: "If someone mentions not wanting to be here, hurting themselves, or being unsafe, don't keep it secret. Tell a trusted adult straight away — or emergency services if there's immediate danger.",
+    category: "others",
+    unlockedBy: ["helpers-hall-2", "chat-corner-3"],
+  },
+  {
+    id: "tip-helper-care",
+    title: "Looking after yourself while helping",
+    body: "You can care about someone and still have a life. Notice when you're running on empty, and let an adult share the load. Helping isn't a job you have to do alone.",
+    category: "others",
+    unlockedBy: ["helpers-hall-3"],
+  },
+  {
+    id: "tip-stigma",
+    title: "Words that keep the door open",
+    body: "Mental health is something everyone has. Try 'they're having a tough time and getting support' instead of a label. Ask what someone needs rather than guessing.",
+    category: "check-in",
+    unlockedBy: ["reflection-tower-2"],
+  },
+  {
+    id: "tip-online-step-away",
+    title: "Step away from a chat",
+    body: "You can mute, leave or screenshot a nasty thread. Step away, breathe, then decide what to do — you don't have to reply live.",
+    category: "boundaries",
+    unlockedBy: ["chat-corner-3"],
+  },
+];
